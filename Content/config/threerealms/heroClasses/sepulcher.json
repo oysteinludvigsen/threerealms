@@ -6,29 +6,15 @@
 		"defaultTavern": 5,
 		"tavern": {},
 		"commander": "obsidianStatue",
-		"mapObject": {
-			"templates": {
-				"default": {
-					"animation": "AH00_.def",
-					"editorAnimation": "AH00_E.def"
-				}
-			}
-		},
-		"animation": {
-			"battle": {
-				"male": "CH00.DEF",
-				"female": "CH01.DEF"
-			}
-		},
 		"primarySkills": {
-			"attack": 2,
-			"defence": 2,
+			"attack": 1,
+			"defence": 3,
 			"spellpower": 1,
 			"knowledge": 1
 		},
 		"lowLevelChance": {
-			"attack": 40,
-			"defence": 35,
+			"attack": 30,
+			"defence": 45,
 			"spellpower": 10,
 			"knowledge": 15
 		},
@@ -37,6 +23,20 @@
 			"defence": 30,
 			"spellpower": 20,
 			"knowledge": 20
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "AH04_.def",
+					"editorAnimation": "AH04_E.def"
+				}
+			}
+		},
+		"animation": {
+			"battle": {
+				"male": "CH05.DEF",
+				"female": "CH04.DEF"
+			}
 		},
 		"secondarySkills": {
 			"pathfinding": 6,
@@ -51,20 +51,20 @@
 			"luck": 5,
 			"ballistics": 5,
 			"eagleEye": 2,
-			"estates": 3,
-			"fireMagic": 1,
-			"airMagic": 4,
+			"estates": 7,
+			"fireMagic": 4,
+			"airMagic": 1,
 			"waterMagic": 2,
 			"earthMagic": 2,
 			"scholar": 1,
-			"tactics": 9,
-			"artillery": 4,
+			"tactics": 6,
+			"artillery": 6,
 			"learning": 3,
-			"offence": 9,
-			"armorer": 7,
+			"offence": 5,
+			"armorer": 10,
 			"intelligence": 1,
 			"sorcery": 1,
-			"resistance": 5,
+			"resistance": 7,
 			"firstAid": 4
 		}
 	},
@@ -75,20 +75,6 @@
 		"defaultTavern": 5,
 		"tavern": {},
 		"commander": "obsidianStatue",
-		"mapObject": {
-			"templates": {
-				"default": {
-					"animation": "AH00_.def",
-					"editorAnimation": "AH00_E.def"
-				}
-			}
-		},
-		"animation": {
-			"battle": {
-				"male": "CH00.DEF",
-				"female": "CH01.DEF"
-			}
-		},
 		"primarySkills": {
 			"attack": 0,
 			"defence": 1,
@@ -97,15 +83,29 @@
 		},
 		"lowLevelChance": {
 			"attack": 10,
-			"defence": 15,
-			"spellpower": 35,
+			"defence": 20,
+			"spellpower": 30,
 			"knowledge": 40
 		},
 		"highLevelChance": {
-			"attack": 20,
-			"defence": 20,
+			"attack": 15,
+			"defence": 25,
 			"spellpower": 30,
 			"knowledge": 30
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "AH05_.def",
+					"editorAnimation": "AH05_E.def"
+				}
+			}
+		},
+		"animation": {
+			"battle": {
+				"male": "CH05.DEF",
+				"female": "CH04.DEF"
+			}
 		},
 		"secondarySkills": {
 			"pathfinding": 3,
@@ -114,17 +114,17 @@
 			"scouting": 3,
 			"diplomacy": 4,
 			"navigation": 2,
-			"leadership": 3,
+			"leadership": 5,
 			"wisdom": 10,
-			"mysticism": 8,
-			"luck": 6,
+			"mysticism": 6,
+			"luck": 3,
 			"ballistics": 2,
 			"eagleEye": 5,
 			"estates": 3,
-			"fireMagic": 2,
-			"airMagic": 8,
-			"waterMagic": 5,
-			"earthMagic": 4,
+			"fireMagic": 8,
+			"airMagic": 2,
+			"waterMagic": 2,
+			"earthMagic": 7,
 			"scholar": 7,
 			"tactics": 2,
 			"artillery": 1,
@@ -134,7 +134,7 @@
 			"intelligence": 8,
 			"sorcery": 7,
 			"resistance": 3,
-			"firstAid": 5
+			"firstAid": 6
 		}
 	}
 }

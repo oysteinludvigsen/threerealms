@@ -4,31 +4,17 @@
 		"defaultTavern": 5,
 		"tavern": {},
 		"commander": "nineTailedKitsune",
-		"mapObject": {
-			"templates": {
-				"default": {
-					"animation": "AH00_.def",
-					"editorAnimation": "AH00_E.def"
-				}
-			}
-		},
-		"animation": {
-			"battle": {
-				"male": "CH00.DEF",
-				"female": "CH01.DEF"
-			}
-		},
 		"name": "Daimyo",
 		"affinity": "might",
 		"primarySkills": {
-			"attack": 2,
-			"defence": 2,
+			"attack": 3,
+			"defence": 1,
 			"spellpower": 1,
 			"knowledge": 1
 		},
 		"lowLevelChance": {
-			"attack": 40,
-			"defence": 35,
+			"attack": 45,
+			"defence": 30,
 			"spellpower": 10,
 			"knowledge": 15
 		},
@@ -37,6 +23,20 @@
 			"defence": 30,
 			"spellpower": 20,
 			"knowledge": 20
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "AH02_.def",
+					"editorAnimation": "AH02_E.def"
+				}
+			}
+		},
+		"animation": {
+			"battle": {
+				"male": "CH02.DEF",
+				"female": "CH03.DEF"
+			}
 		},
 		"secondarySkills": {
 			"pathfinding": 6,
@@ -73,20 +73,6 @@
 		"defaultTavern": 5,
 		"tavern": {},
 		"commander": "nineTailedKitsune",
-		"mapObject": {
-			"templates": {
-				"default": {
-					"animation": "AH00_.def",
-					"editorAnimation": "AH00_E.def"
-				}
-			}
-		},
-		"animation": {
-			"battle": {
-				"male": "CH00.DEF",
-				"female": "CH01.DEF"
-			}
-		},
 		"name": "Onmyoji",
 		"affinity": "magic",
 		"primarySkills": {
@@ -106,6 +92,20 @@
 			"defence": 20,
 			"spellpower": 30,
 			"knowledge": 30
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "AH03_.def",
+					"editorAnimation": "AH03_E.def"
+				}
+			}
+		},
+		"animation": {
+			"battle": {
+				"male": "CH02.DEF",
+				"female": "CH03.DEF"
+			}
 		},
 		"secondarySkills": {
 			"pathfinding": 3,

@@ -45,12 +45,13 @@
 			}
 		},
 		"sound": {
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
+			"attack": "HALBATTK.wav",
+			"defend": "HALBDFND.wav",
+			"killed": "HALBKILL.wav",
+			"move": "HALBMOVE.wav",
+			"wince": "HALBWNCE.wav"
 		},
+		"horde": 7,
 		"upgrades": [
 			"samurai"
 		]
@@ -105,12 +106,13 @@
 			}
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
-		}
+			"attack": "CRUSATTK.wav",
+			"defend": "CRUSDFND.wav",
+			"killed": "CRUSKILL.wav",
+			"move": "CRUSMOVE.wav",
+			"wince": "CRUSWNCE.wav"
+		},
+		"horde": 7
 	},
 	"kappa": {
 		"name": {
@@ -154,11 +156,11 @@
 			}
 		},
 		"sound": {
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
+			"attack": "PLIZATTK.wav",
+			"defend": "PLIZDFND.wav",
+			"killed": "PLIZKILL.wav",
+			"move": "PLIZMOVE.wav",
+			"wince": "PLIZWNCE.wav"
 		},
 		"upgrades": [
 			"kappaElder"
@@ -211,11 +213,11 @@
 			}
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "ALIZATTK.wav",
+			"defend": "ALIZDFND.wav",
+			"killed": "ALIZKILL.wav",
+			"move": "ALIZMOVE.wav",
+			"wince": "ALIZWNCE.wav"
 		}
 	},
 	"tengu": {
@@ -264,11 +266,11 @@
 			}
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "GRIFATTK.wav",
+			"defend": "GRIFDFND.wav",
+			"killed": "GRIFKILL.wav",
+			"move": "GRIFMOVE.wav",
+			"wince": "GRIFWNCE.wav"
 		},
 		"upgrades": [
 			"daitengu"
@@ -323,11 +325,11 @@
 			}
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "RGRFATTK.wav",
+			"defend": "RGRFDFND.wav",
+			"killed": "RGRFKILL.wav",
+			"move": "RGRFMOVE.wav",
+			"wince": "RGRFWNCE.wav"
 		}
 	},
 	"kitsune": {
@@ -378,7 +380,7 @@
 				"attack": 1.0
 			},
 			"missile": {
-				"projectile": "PMAGEX.DEF",
+				"attackClimaxFrame": 3,
 				"frameAngles": [
 					90,
 					72,
@@ -390,24 +392,24 @@
 					-72,
 					-90
 				],
-				"attackClimaxFrame": 5,
 				"offset": {
-					"upperX": 12,
-					"upperY": -34,
-					"middleX": 20,
-					"middleY": -24,
-					"lowerX": 12,
-					"lowerY": -10
-				}
+					"upperX": 36,
+					"upperY": -84,
+					"middleX": 44,
+					"middleY": -70,
+					"lowerX": 36,
+					"lowerY": -54
+				},
+				"projectile": "threerealms/pagoda/PKitsune.def"
 			}
 		},
 		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEDFND.wav",
-			"killed": "MAGEKILL.wav",
-			"move": "MAGEMOVE.wav",
-			"wince": "MAGEWNCE.wav",
-			"shoot": "MAGESHOT.wav"
+			"attack": "ENCHATTK.wav",
+			"defend": "ENCHDFND.wav",
+			"killed": "ENCHKILL.wav",
+			"move": "ENCHMOVE.wav",
+			"wince": "ENCHWNCE.wav",
+			"shoot": "GOGGSHOT.wav"
 		},
 		"shots": 12,
 		"upgrades": [
@@ -466,7 +468,7 @@
 				"attack": 1.0
 			},
 			"missile": {
-				"projectile": "PMAGEX.DEF",
+				"attackClimaxFrame": 3,
 				"frameAngles": [
 					90,
 					72,
@@ -478,24 +480,24 @@
 					-72,
 					-90
 				],
-				"attackClimaxFrame": 5,
 				"offset": {
-					"upperX": 12,
-					"upperY": -34,
-					"middleX": 20,
-					"middleY": -24,
-					"lowerX": 12,
-					"lowerY": -10
-				}
+					"upperX": 36,
+					"upperY": -84,
+					"middleX": 44,
+					"middleY": -70,
+					"lowerX": 36,
+					"lowerY": -54
+				},
+				"projectile": "threerealms/pagoda/PNineTailedKitsune.def"
 			}
 		},
 		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEDFND.wav",
-			"killed": "MAGEKILL.wav",
-			"move": "MAGEMOVE.wav",
-			"wince": "MAGEWNCE.wav",
-			"shoot": "MAGESHOT.wav"
+			"attack": "ENCHATTK.wav",
+			"defend": "ENCHDFND.wav",
+			"killed": "ENCHKILL.wav",
+			"move": "ENCHMOVE.wav",
+			"wince": "ENCHWNCE.wav",
+			"shoot": "ENCHSHOT.wav"
 		},
 		"shots": 24
 	},
@@ -541,11 +543,11 @@
 			}
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "OGREATTK.wav",
+			"defend": "OGREDFND.wav",
+			"killed": "OGREKILL.wav",
+			"move": "OGREMOVE.wav",
+			"wince": "OGREWNCE.wav"
 		},
 		"upgrades": [
 			"oniWarlord"
@@ -598,11 +600,11 @@
 			}
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "OGRMATTK.wav",
+			"defend": "OGRMDFND.wav",
+			"killed": "OGRMKILL.wav",
+			"move": "OGRMMOVE.wav",
+			"wince": "OGRMWNCE.wav"
 		}
 	},
 	"kirin": {
@@ -651,11 +653,11 @@
 			}
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "UNICATTK.wav",
+			"defend": "UNICDFND.wav",
+			"killed": "UNICKILL.wav",
+			"move": "UNICMOVE.wav",
+			"wince": "UNICWNCE.wav"
 		},
 		"upgrades": [
 			"thunderKirin"
@@ -717,11 +719,11 @@
 			}
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "WUNCATTK.wav",
+			"defend": "WUNCDFND.wav",
+			"killed": "WUNCKILL.wav",
+			"move": "WUNCMOVE.wav",
+			"wince": "WUNCWNCE.wav"
 		}
 	},
 	"jadeDragon": {
@@ -860,11 +862,11 @@
 			}
 		},
 		"sound": {
-			"attack": "GRDRATTK.wav",
-			"defend": "GRDRDFND.wav",
-			"killed": "GRDRKILL.wav",
-			"move": "GRDRMOVE.wav",
-			"wince": "GRDRWNCE.wav"
+			"attack": "GODRATTK.wav",
+			"defend": "GODRDFND.wav",
+			"killed": "GODRKILL.wav",
+			"move": "GODRMOVE.wav",
+			"wince": "GODRWNCE.wav"
 		}
 	}
 }

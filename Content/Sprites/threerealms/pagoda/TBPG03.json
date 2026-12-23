@@ -4,6 +4,34 @@
 		{
 			"frame": 0,
 			"file": "TBPG03.png"
+		},
+		{
+			"frame": 1,
+			"file": "TBPG03b.png"
+		},
+		{
+			"frame": 2,
+			"file": "TBPG03c.png"
+		},
+		{
+			"frame": 3,
+			"file": "TBPG03d.png"
+		},
+		{
+			"frame": 4,
+			"file": "TBPG03e.png"
+		},
+		{
+			"frame": 5,
+			"file": "TBPG03f.png"
+		},
+		{
+			"frame": 6,
+			"file": "TBPG03g.png"
+		},
+		{
+			"frame": 7,
+			"file": "TBPG03h.png"
 		}
 	]
 }

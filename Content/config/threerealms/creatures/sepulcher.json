@@ -41,12 +41,13 @@
 			"map": "threerealms/sepulcher/AVScarab.def"
 		},
 		"sound": {
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
+			"attack": "DFLYATTK.wav",
+			"defend": "DFLYDFND.wav",
+			"killed": "DFLYKILL.wav",
+			"move": "DFLYMOVE.wav",
+			"wince": "DFLYWNCE.wav"
 		},
+		"horde": 8,
 		"upgrades": [
 			"gildedScarab"
 		]
@@ -93,12 +94,13 @@
 			"map": "threerealms/sepulcher/AVGildedScarab.def"
 		},
 		"sound": {
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
-		}
+			"attack": "FDFLATTK.wav",
+			"defend": "FDFLDFND.wav",
+			"killed": "FDFLKILL.wav",
+			"move": "FDFLMOVE.wav",
+			"wince": "FDFLWNCE.wav"
+		},
+		"horde": 8
 	},
 	"jackal": {
 		"name": {
@@ -142,11 +144,11 @@
 			"map": "threerealms/sepulcher/AVJackal.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "GNOLATTK.wav",
+			"defend": "GNOLDFND.wav",
+			"killed": "GNOLKILL.wav",
+			"move": "GNOLMOVE.wav",
+			"wince": "GNOLWNCE.wav"
 		},
 		"upgrades": [
 			"jackalGuard"
@@ -198,11 +200,11 @@
 			"map": "threerealms/sepulcher/AVJackalGuard.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "GNLMATTK.wav",
+			"defend": "GNLMDFND.wav",
+			"killed": "GNLMKILL.wav",
+			"move": "GNLMMOVE.wav",
+			"wince": "GNLMWNCE.wav"
 		}
 	},
 	"priestess": {
@@ -250,7 +252,7 @@
 			},
 			"map": "threerealms/sepulcher/AVPriestess.def",
 			"missile": {
-				"projectile": "PMAGEX.DEF",
+				"attackClimaxFrame": 3,
 				"frameAngles": [
 					90,
 					72,
@@ -262,24 +264,24 @@
 					-72,
 					-90
 				],
-				"attackClimaxFrame": 3,
 				"offset": {
-					"upperX": 12,
-					"upperY": -34,
-					"middleX": 20,
-					"middleY": -24,
-					"lowerX": 12,
-					"lowerY": -10
-				}
+					"upperX": 38,
+					"upperY": -92,
+					"middleX": 46,
+					"middleY": -78,
+					"lowerX": 38,
+					"lowerY": -62
+				},
+				"projectile": "threerealms/sepulcher/PPriestess.def"
 			}
 		},
 		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEDFND.wav",
-			"killed": "MAGEKILL.wav",
-			"move": "MAGEMOVE.wav",
-			"wince": "MAGEWNCE.wav",
-			"shoot": "MAGESHOT.wav"
+			"attack": "WELFATTK.wav",
+			"defend": "WELFDFND.wav",
+			"killed": "WELFKILL.wav",
+			"move": "WELFMOVE.wav",
+			"wince": "WELFWNCE.wav",
+			"shoot": "MONKSHOT.wav"
 		},
 		"shots": 12,
 		"upgrades": [
@@ -334,7 +336,7 @@
 			},
 			"map": "threerealms/sepulcher/AVSunOracle.def",
 			"missile": {
-				"projectile": "PMAGEX.DEF",
+				"attackClimaxFrame": 3,
 				"frameAngles": [
 					90,
 					72,
@@ -346,24 +348,95 @@
 					-72,
 					-90
 				],
-				"attackClimaxFrame": 3,
 				"offset": {
-					"upperX": 12,
-					"upperY": -34,
-					"middleX": 20,
-					"middleY": -24,
-					"lowerX": 12,
-					"lowerY": -10
-				}
+					"upperX": 38,
+					"upperY": -92,
+					"middleX": 46,
+					"middleY": -78,
+					"lowerX": 38,
+					"lowerY": -62
+				},
+				"ray": [
+					{
+						"start": [
+							255,
+							150,
+							30,
+							160
+						],
+						"end": [
+							255,
+							120,
+							20,
+							60
+						]
+					},
+					{
+						"start": [
+							255,
+							206,
+							80,
+							230
+						],
+						"end": [
+							255,
+							190,
+							60,
+							150
+						]
+					},
+					{
+						"start": [
+							255,
+							250,
+							210,
+							255
+						],
+						"end": [
+							255,
+							244,
+							190,
+							255
+						]
+					},
+					{
+						"start": [
+							255,
+							206,
+							80,
+							230
+						],
+						"end": [
+							255,
+							190,
+							60,
+							150
+						]
+					},
+					{
+						"start": [
+							255,
+							150,
+							30,
+							160
+						],
+						"end": [
+							255,
+							120,
+							20,
+							60
+						]
+					}
+				]
 			}
 		},
 		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEDFND.wav",
-			"killed": "MAGEKILL.wav",
-			"move": "MAGEMOVE.wav",
-			"wince": "MAGEWNCE.wav",
-			"shoot": "MAGESHOT.wav"
+			"attack": "GELFATTK.wav",
+			"defend": "GELFDFND.wav",
+			"killed": "GELFKILL.wav",
+			"move": "GELFMOVE.wav",
+			"wince": "GELFWNCE.wav",
+			"shoot": "ZELTSHOT.wav"
 		},
 		"shots": 24
 	},
@@ -413,11 +486,11 @@
 			"map": "threerealms/sepulcher/AVStatue.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "SGLMATTK.wav",
+			"defend": "SGLMDFND.wav",
+			"killed": "SGLMKILL.wav",
+			"move": "SGLMMOVE.wav",
+			"wince": "SGLMWNCE.wav"
 		},
 		"upgrades": [
 			"obsidianStatue"
@@ -473,11 +546,11 @@
 			"map": "threerealms/sepulcher/AVObsidianStatue.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "DGLMATTK.wav",
+			"defend": "DGLMDFND.wav",
+			"killed": "DGLMKILL.wav",
+			"move": "DGLMMOVE.wav",
+			"wince": "DGLMWNCE.wav"
 		}
 	},
 	"uraeus": {
@@ -522,11 +595,11 @@
 			"map": "threerealms/sepulcher/AVUraeus.def"
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "MEDUATTK.wav",
+			"defend": "MEDUDFND.wav",
+			"killed": "MEDUKILL.wav",
+			"move": "MEDUMOVE.wav",
+			"wince": "MEDUWNCE.wav"
 		},
 		"upgrades": [
 			"royalUraeus"
@@ -580,11 +653,11 @@
 			"map": "threerealms/sepulcher/AVRoyalUraeus.def"
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "MEDQATTK.wav",
+			"defend": "MEDQDFND.wav",
+			"killed": "MEDQKILL.wav",
+			"move": "MEDQMOVE.wav",
+			"wince": "MEDQWNCE.wav"
 		}
 	},
 	"ammit": {
@@ -629,11 +702,11 @@
 			"map": "threerealms/sepulcher/AVAmmit.def"
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "BASLATTK.wav",
+			"defend": "BASLDFND.wav",
+			"killed": "BASLKILL.wav",
+			"move": "BASLMOVE.wav",
+			"wince": "BASLWNCE.wav"
 		},
 		"upgrades": [
 			"ammitDevourer"
@@ -686,11 +759,11 @@
 			"map": "threerealms/sepulcher/AVAmmitDevourer.def"
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "GBASATTK.wav",
+			"defend": "GBASDFND.wav",
+			"killed": "GBASKILL.wav",
+			"move": "GBASMOVE.wav",
+			"wince": "GBASWNCE.wav"
 		}
 	},
 	"sphinx": {
@@ -747,11 +820,11 @@
 			"map": "threerealms/sepulcher/AVSphinx.def"
 		},
 		"sound": {
-			"attack": "GRDRATTK.wav",
-			"defend": "GRDRDFND.wav",
-			"killed": "GRDRKILL.wav",
-			"move": "GRDRMOVE.wav",
-			"wince": "GRDRWNCE.wav"
+			"attack": "MANTATTK.wav",
+			"defend": "MANTDFND.wav",
+			"killed": "MANTKILL.wav",
+			"move": "MANTMOVE.wav",
+			"wince": "MANTWNCE.wav"
 		},
 		"upgrades": [
 			"royalSphinx"
@@ -815,11 +888,11 @@
 			"map": "threerealms/sepulcher/AVRoyalSphinx.def"
 		},
 		"sound": {
-			"attack": "GRDRATTK.wav",
-			"defend": "GRDRDFND.wav",
-			"killed": "GRDRKILL.wav",
-			"move": "GRDRMOVE.wav",
-			"wince": "GRDRWNCE.wav"
+			"attack": "SCRPATTK.wav",
+			"defend": "SCRPDFND.wav",
+			"killed": "SCRPKILL.wav",
+			"move": "SCRPMOVE.wav",
+			"wince": "SCRPWNCE.wav"
 		}
 	}
 }

@@ -41,12 +41,13 @@
 			"map": "threerealms/mycelium/AVSporeling.def"
 		},
 		"sound": {
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
+			"attack": "HALFATTK.wav",
+			"defend": "HALFDFND.wav",
+			"killed": "HALFKILL.wav",
+			"move": "HALFMOVE.wav",
+			"wince": "HALFWNCE.wav"
 		},
+		"horde": 9,
 		"upgrades": [
 			"sporeSwarm"
 		]
@@ -93,12 +94,13 @@
 			"map": "threerealms/mycelium/AVSporeSwarm.def"
 		},
 		"sound": {
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
-		}
+			"attack": "IMPPATTK.wav",
+			"defend": "IMPPDFND.wav",
+			"killed": "IMPPKILL.wav",
+			"move": "IMPPMOVE.wav",
+			"wince": "IMPPWNCE.wav"
+		},
+		"horde": 9
 	},
 	"creeper": {
 		"name": {
@@ -142,11 +144,11 @@
 			"map": "threerealms/mycelium/AVCreeper.def"
 		},
 		"sound": {
-			"attack": "PIKEATTK.wav",
-			"defend": "PIKEDFND.wav",
-			"killed": "PIKEKILL.wav",
-			"move": "PIKEMOVE.wav",
-			"wince": "PIKEWNCE.wav"
+			"attack": "TREEATTK.wav",
+			"defend": "TREEDFND.wav",
+			"killed": "TREEKILL.wav",
+			"move": "TREEMOVE.wav",
+			"wince": "TREEWNCE.wav"
 		},
 		"upgrades": [
 			"blightCreeper"
@@ -200,11 +202,11 @@
 			"map": "threerealms/mycelium/AVBlightCreeper.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "BTREATTK.wav",
+			"defend": "BTREDFND.wav",
+			"killed": "BTREKILL.wav",
+			"move": "BTREMOVE.wav",
+			"wince": "BTREWNCE.wav"
 		}
 	},
 	"spitter": {
@@ -252,7 +254,7 @@
 			},
 			"map": "threerealms/mycelium/AVSpitter.def",
 			"missile": {
-				"projectile": "PMAGEX.DEF",
+				"attackClimaxFrame": 3,
 				"frameAngles": [
 					90,
 					72,
@@ -264,24 +266,24 @@
 					-72,
 					-90
 				],
-				"attackClimaxFrame": 3,
 				"offset": {
-					"upperX": 12,
-					"upperY": -34,
-					"middleX": 20,
-					"middleY": -24,
-					"lowerX": 12,
-					"lowerY": -10
-				}
+					"upperX": 32,
+					"upperY": -58,
+					"middleX": 40,
+					"middleY": -44,
+					"lowerX": 32,
+					"lowerY": -28
+				},
+				"projectile": "threerealms/mycelium/PSpitter.def"
 			}
 		},
 		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEDFND.wav",
-			"killed": "MAGEKILL.wav",
-			"move": "MAGEMOVE.wav",
-			"wince": "MAGEWNCE.wav",
-			"shoot": "MAGESHOT.wav"
+			"attack": "BOARATTK.wav",
+			"defend": "BOARDFND.wav",
+			"killed": "BOARKILL.wav",
+			"move": "BOARMOVE.wav",
+			"wince": "BOARWNCE.wav",
+			"shoot": "LICHSHOT.wav"
 		},
 		"shots": 12,
 		"upgrades": [
@@ -338,7 +340,7 @@
 			},
 			"map": "threerealms/mycelium/AVRotSpitter.def",
 			"missile": {
-				"projectile": "PMAGEX.DEF",
+				"attackClimaxFrame": 3,
 				"frameAngles": [
 					90,
 					72,
@@ -350,24 +352,24 @@
 					-72,
 					-90
 				],
-				"attackClimaxFrame": 3,
 				"offset": {
-					"upperX": 12,
-					"upperY": -34,
-					"middleX": 20,
-					"middleY": -24,
-					"lowerX": 12,
-					"lowerY": -10
-				}
+					"upperX": 32,
+					"upperY": -58,
+					"middleX": 40,
+					"middleY": -44,
+					"lowerX": 32,
+					"lowerY": -28
+				},
+				"projectile": "threerealms/mycelium/PRotSpitter.def"
 			}
 		},
 		"sound": {
-			"attack": "MAGEATTK.wav",
-			"defend": "MAGEDFND.wav",
-			"killed": "MAGEKILL.wav",
-			"move": "MAGEMOVE.wav",
-			"wince": "MAGEWNCE.wav",
-			"shoot": "MAGESHOT.wav"
+			"attack": "BOARATTK.wav",
+			"defend": "BOARDFND.wav",
+			"killed": "BOARKILL.wav",
+			"move": "BOARMOVE.wav",
+			"wince": "BOARWNCE.wav",
+			"shoot": "PLCHSHOT.wav"
 		},
 		"shots": 24
 	},
@@ -418,11 +420,11 @@
 			"map": "threerealms/mycelium/AVMycelgolem.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "EELMATTK.wav",
+			"defend": "EELMDFND.wav",
+			"killed": "EELMKILL.wav",
+			"move": "EELMMOVE.wav",
+			"wince": "EELMWNCE.wav"
 		},
 		"upgrades": [
 			"elderMycelgolem"
@@ -475,11 +477,11 @@
 			"map": "threerealms/mycelium/AVElderMycelgolem.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "MAGMATTK.wav",
+			"defend": "MAGMDFND.wav",
+			"killed": "MAGMKILL.wav",
+			"move": "MAGMMOVE.wav",
+			"wince": "MAGMWNCE.wav"
 		}
 	},
 	"rottroll": {
@@ -524,11 +526,11 @@
 			"map": "threerealms/mycelium/AVRottroll.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "TRLLATTK.wav",
+			"defend": "TRLLDFND.wav",
+			"killed": "TRLLKILL.wav",
+			"move": "TRLLMOVE.wav",
+			"wince": "TRLLWNCE.wav"
 		},
 		"upgrades": [
 			"blightTroll"
@@ -582,11 +584,11 @@
 			"map": "threerealms/mycelium/AVBlightTroll.def"
 		},
 		"sound": {
-			"attack": "HALBATTK.wav",
-			"defend": "HALBDFND.wav",
-			"killed": "HALBKILL.wav",
-			"move": "HALBMOVE.wav",
-			"wince": "HALBWNCE.wav"
+			"attack": "TRLLATTK.wav",
+			"defend": "TRLLDFND.wav",
+			"killed": "TRLLKILL.wav",
+			"move": "TRLLMOVE.wav",
+			"wince": "TRLLWNCE.wav"
 		}
 	},
 	"sporemother": {
@@ -635,11 +637,11 @@
 			"map": "threerealms/mycelium/AVSporemother.def"
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "HYDRATTK.wav",
+			"defend": "HYDRDFND.wav",
+			"killed": "HYDRKILL.wav",
+			"move": "HYDRMOVE.wav",
+			"wince": "HYDRWNCE.wav"
 		},
 		"upgrades": [
 			"sporeMatriarch"
@@ -694,11 +696,11 @@
 			"map": "threerealms/mycelium/AVSporeMatriarch.def"
 		},
 		"sound": {
-			"attack": "ROCCATTK.wav",
-			"defend": "ROCCDFND.wav",
-			"killed": "ROCCKILL.wav",
-			"move": "ROCCMOVE.wav",
-			"wince": "ROCCWNCE.wav"
+			"attack": "CHYDATTK.wav",
+			"defend": "CHYDDFND.wav",
+			"killed": "CHYDKILL.wav",
+			"move": "CHYDMOVE.wav",
+			"wince": "CHYDWNCE.wav"
 		}
 	},
 	"colossus": {
@@ -752,11 +754,11 @@
 			"map": "threerealms/mycelium/AVColossus.def"
 		},
 		"sound": {
-			"attack": "GRDRATTK.wav",
-			"defend": "GRDRDFND.wav",
-			"killed": "GRDRKILL.wav",
-			"move": "GRDRMOVE.wav",
-			"wince": "GRDRWNCE.wav"
+			"attack": "YBMHATTK.wav",
+			"defend": "YBMHDFND.wav",
+			"killed": "YBMHKILL.wav",
+			"move": "YBMHMOVE.wav",
+			"wince": "YBMHWNCE.wav"
 		},
 		"upgrades": [
 			"mycelialTitan"
@@ -817,11 +819,11 @@
 			"map": "threerealms/mycelium/AVMycelialTitan.def"
 		},
 		"sound": {
-			"attack": "GRDRATTK.wav",
-			"defend": "GRDRDFND.wav",
-			"killed": "GRDRKILL.wav",
-			"move": "GRDRMOVE.wav",
-			"wince": "GRDRWNCE.wav"
+			"attack": "BMTHATTK.wav",
+			"defend": "BMTHDFND.wav",
+			"killed": "BMTHKILL.wav",
+			"move": "BMTHMOVE.wav",
+			"wince": "BMTHWNCE.wav"
 		}
 	}
 }
