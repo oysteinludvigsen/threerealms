@@ -265,12 +265,12 @@
 					-90
 				],
 				"offset": {
-					"upperX": 38,
-					"upperY": -92,
-					"middleX": 46,
-					"middleY": -78,
-					"lowerX": 38,
-					"lowerY": -62
+					"upperX": 34,
+					"upperY": -70,
+					"middleX": 42,
+					"middleY": -56,
+					"lowerX": 34,
+					"lowerY": -40
 				},
 				"projectile": "threerealms/sepulcher/PPriestess.def"
 			}
@@ -349,12 +349,12 @@
 					-90
 				],
 				"offset": {
-					"upperX": 38,
-					"upperY": -92,
-					"middleX": 46,
-					"middleY": -78,
-					"lowerX": 38,
-					"lowerY": -62
+					"upperX": 45,
+					"upperY": -69,
+					"middleX": 53,
+					"middleY": -55,
+					"lowerX": 45,
+					"lowerY": -39
 				},
 				"ray": [
 					{

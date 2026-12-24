@@ -1,0 +1,229 @@
+{
+ "basepath": "threerealms/pagoda/CCelestialDragon/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "00.png",
+    "01.png",
+    "02.png",
+    "03.png",
+    "04.png",
+    "05.png",
+    "06.png",
+    "07.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 1,
+   "frames": [
+    "08.png",
+    "09.png",
+    "10.png",
+    "11.png",
+    "12.png",
+    "13.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 2,
+   "frames": [
+    "14.png",
+    "15.png",
+    "16.png",
+    "17.png",
+    "18.png",
+    "19.png",
+    "20.png",
+    "21.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 3,
+   "frames": [
+    "22.png",
+    "23.png",
+    "24.png",
+    "25.png",
+    "26.png",
+    "27.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 4,
+   "frames": [
+    "28.png",
+    "29.png",
+    "30.png",
+    "31.png",
+    "32.png",
+    "33.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 5,
+   "frames": [
+    "34.png",
+    "35.png",
+    "36.png",
+    "37.png",
+    "38.png",
+    "39.png",
+    "40.png",
+    "40.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 7,
+   "frames": [
+    "41.png",
+    "42.png",
+    "43.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 8,
+   "frames": [
+    "43.png",
+    "42.png",
+    "41.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 9,
+   "frames": [
+    "41.png",
+    "42.png",
+    "43.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 10,
+   "frames": [
+    "43.png",
+    "42.png",
+    "41.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 11,
+   "frames": [
+    "44.png",
+    "45.png",
+    "46.png",
+    "47.png",
+    "48.png",
+    "49.png",
+    "50.png",
+    "51.png",
+    "52.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 12,
+   "frames": [
+    "44.png",
+    "53.png",
+    "54.png",
+    "55.png",
+    "56.png",
+    "57.png",
+    "58.png",
+    "59.png",
+    "52.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 13,
+   "frames": [
+    "44.png",
+    "60.png",
+    "61.png",
+    "62.png",
+    "63.png",
+    "64.png",
+    "65.png",
+    "66.png",
+    "52.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 17,
+   "frames": [
+    "44.png",
+    "45.png",
+    "46.png",
+    "47.png",
+    "48.png",
+    "49.png",
+    "50.png",
+    "51.png",
+    "52.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 18,
+   "frames": [
+    "44.png",
+    "53.png",
+    "54.png",
+    "55.png",
+    "56.png",
+    "57.png",
+    "58.png",
+    "59.png",
+    "52.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 19,
+   "frames": [
+    "44.png",
+    "60.png",
+    "61.png",
+    "62.png",
+    "63.png",
+    "64.png",
+    "65.png",
+    "66.png",
+    "52.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 20,
+   "frames": [
+    "67.png",
+    "68.png",
+    "69.png",
+    "70.png"
+   ],
+   "generateOverlay": 1
+  },
+  {
+   "group": 21,
+   "frames": [
+    "71.png",
+    "72.png",
+    "73.png",
+    "74.png"
+   ],
+   "generateOverlay": 1
+  }
+ ]
+}

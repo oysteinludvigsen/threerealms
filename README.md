@@ -17,10 +17,16 @@ In the VCMI launcher, add this address as an extra mod repository and install "T
 Or copy this folder to `Documents\My Games\vcmi\Mods\threerealms` (so that `mod.json` is directly inside it)
 and enable "Three Realms" in the launcher. You need your own copy of Heroes III; no other mods are required.
 
+## What is new in 0.6.0
+
+- New art for every upgraded creature, and for the Tengu, Kitsune, Sporeling and Fungal Colossus.
+  Upgrades used to be recoloured copies of the basic creature; now each one is a figure of its own.
+- Natural colours: the hard contrast and dark outlines from 0.5.0 are gone.
+- High resolution: creatures and their icons come at double size, and VCMI uses them when
+  the game is shown larger than 100%, as it normally is on a modern screen.
+
 ## What is new in 0.5.0
 
-- All 42 creatures were rendered again: crisper, with stronger contrast and without colour fringes.
-  Upgraded creatures now have their own look instead of a simple recolour.
 - Every shooter has its own projectile, and creatures use sounds that suit them.
 - Each faction has its own music, siege walls, moat and boat, taken from the original
   factions that fit best. Before, all three used the Castle's.
@@ -34,10 +40,11 @@ Finish games that you started with an older version before you update, or keep t
 
 ## Going back to an earlier version
 
-Every release has a tag. To get the version from before 0.5.0, download
+Every release has a tag. Download
+[v0.5.0](https://github.com/oysteinludvigsen/threerealms/archive/refs/tags/v0.5.0.zip) or
 [v0.4.3](https://github.com/oysteinludvigsen/threerealms/archive/refs/tags/v0.4.3.zip)
 and replace the content of your `Mods\threerealms` folder with the folder inside the zip.
-The launcher will then offer 0.5.0 as an update; just leave it.
+The launcher will then offer the newest version as an update; just leave it.
 
 ## Status
 

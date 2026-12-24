@@ -393,12 +393,12 @@
 					-90
 				],
 				"offset": {
-					"upperX": 36,
-					"upperY": -84,
-					"middleX": 44,
-					"middleY": -70,
-					"lowerX": 36,
-					"lowerY": -54
+					"upperX": 41,
+					"upperY": -63,
+					"middleX": 49,
+					"middleY": -49,
+					"lowerX": 41,
+					"lowerY": -33
 				},
 				"projectile": "threerealms/pagoda/PKitsune.def"
 			}
@@ -481,12 +481,12 @@
 					-90
 				],
 				"offset": {
-					"upperX": 36,
-					"upperY": -84,
-					"middleX": 44,
-					"middleY": -70,
-					"lowerX": 36,
-					"lowerY": -54
+					"upperX": 28,
+					"upperY": -94,
+					"middleX": 36,
+					"middleY": -80,
+					"lowerX": 28,
+					"lowerY": -64
 				},
 				"projectile": "threerealms/pagoda/PNineTailedKitsune.def"
 			}

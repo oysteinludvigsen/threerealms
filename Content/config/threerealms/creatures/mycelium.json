@@ -267,12 +267,12 @@
 					-90
 				],
 				"offset": {
-					"upperX": 32,
-					"upperY": -58,
-					"middleX": 40,
-					"middleY": -44,
-					"lowerX": 32,
-					"lowerY": -28
+					"upperX": 36,
+					"upperY": -66,
+					"middleX": 44,
+					"middleY": -52,
+					"lowerX": 36,
+					"lowerY": -36
 				},
 				"projectile": "threerealms/mycelium/PSpitter.def"
 			}
